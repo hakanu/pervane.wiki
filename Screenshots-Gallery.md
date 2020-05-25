@@ -33,7 +33,7 @@ as your favorite file browser's hierarchy.
 
 * Flow Chart support in markdown
 
-![](flowchart.jpg)
+![](flow_chart.jpg)
 
 * TeX/KaTeX support in markdown for math expressions
 
