@@ -1,21 +1,23 @@
 # Pervane Screenshot Gallery
 
+## Getting Started 
+
 * Configurable single or multi user cookie based login and configurable email validation
 
 ![](login.jpg)
 
-* General look and feel
-
-![](general_look.jpg)
-
-* Tabbed view in single page
-
+## General look and feel
+ 
 ![](general_look.jpg)
 
 * File tree on the sidebar with infinite nestability and same
 as your favorite file browser's hierarchy.
 
 ![](file_tree.jpg)
+
+* Single page with tons of tabs which quickly switch notes
+
+![](tabs.jpg)
 
 * Quick search in your file tree.
 
@@ -28,6 +30,26 @@ as your favorite file browser's hierarchy.
 * Really advanced markdown with a WSIWYG toolbar
 
 ![](markdown.jpg)
+
+* Flow Chart support in markdown
+
+![](flowchart.jpg)
+
+* TeX/KaTeX support in markdown for math expressions
+
+![](tex_katex_support.jpg)
+
+* Emoji rendering (crucial)
+
+![](emoji_rendering.jpg)
+
+* GFM Task lists for your todo lists within markdown
+
+![](gfm_task_lists.jpg)
+
+* Code snippet highlighting within markdown
+
+![](markdown_code_highlight)
 
 * Embedded images from your local (append /_img/ to the path.)
 
