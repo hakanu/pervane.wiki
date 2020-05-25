@@ -3,10 +3,13 @@
 * Configurable single or multi user cookie based login and configurable email validation
 
 ![](login.jpg)
+
 * General look and feel
+
 ![](general_look.jpg)
 
 * Tabbed view in single page
+
 ![](general_look.jpg)
 
 * File tree on the sidebar with infinite nestability and same
