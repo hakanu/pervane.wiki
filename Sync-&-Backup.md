@@ -1,5 +1,3 @@
-# Sync & Backup
-
 Since pervane works with regular files, you can use any sync mechanism to sync your files with one of these:
 - [Syncthing](https://syncthing.net/): my go-to self hosted syncing mechanism, too few impact on CPU
 - [Dropbox](https://www.dropbox.com/): Not my favorite since it's 3rd party, unpredictable load on host CPU and battery life of the mobile phone.
