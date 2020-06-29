@@ -16,7 +16,7 @@ Package details here: https://pypi.org/project/pervane/
 ### Via Docker
 
 The following command starts pervane in a container on `port=5000` with the
-host network. You can see it at `localhost:5000` on your browsers.
+host network. You can see it at `localhost:5000` on your browser.
 
 ```shell
 docker run --network host pervane/pervane
