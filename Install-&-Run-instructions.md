@@ -53,9 +53,9 @@ pip install --upgrade pervane
 The `latest` `pervane/pervane` image on Docker Hub contains the most recent
 pervane version which existed at the build time of the image. If a new pervane
 version is published after you pull the `latest` image, when you run a
-container, the container will internally upgrade pervane before starting it.
+container, the container will internally update pervane before starting it.
 However, when you stop the container and run another one, it will repeat the
-upgrade step. A warning is printed to remind you to pull the new `latest` image
+update step. A warning is printed to remind you to pull the new `latest` image
 from Docker Hub again so that you can use the image that contains the new
 pervane version.
 
