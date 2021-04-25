@@ -15,6 +15,8 @@ Since pervane works with regular files, you can use any sync mechanism to sync y
 Since pervane works with files, you can sync your files with your favorite sync
 tool which can be let's say syncthing. You can easily use any markdown editor from the store and show your sync location for your edits.
 
+For example I use this one to sync my notes to Dropbox and/or google drive: [FolderSync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite)
+
 For iOS, there is no syncthing so I recommend going for something like 
 nextcloud, google drive or dropbox etc option with an offline markdown editor.
 
